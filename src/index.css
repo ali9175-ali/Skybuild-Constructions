@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #F5F2EE;
+    color: #1A1A1A;
+  }
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-serif-editorial {
+  font-family: 'Newsreader', 'Cormorant Garamond', 'Playfair Display', serif;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', 'Cormorant Garamond', serif;
+}
+
+.font-mono-cad {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.font-script {
+  font-family: 'Playfair Display', 'Newsreader', serif;
+  font-style: italic;
+}
+
+/* Editorial Architectural Dot Matrix Pattern */
+.bg-editorial-dot {
+  background-size: 20px 20px;
+  background-image: radial-gradient(#1A1A1A 0.6px, transparent 0.6px);
+}
+
+/* Warm Parchment Blueprint Grid */
+.bg-blueprint-grid {
+  background-size: 24px 24px;
+  background-image: 
+    linear-gradient(to right, rgba(26, 26, 26, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 26, 26, 0.05) 1px, transparent 1px);
+}
+
+.bg-cad-cyan-grid {
+  background-size: 20px 20px;
+  background-image: 
+    linear-gradient(to right, rgba(26, 26, 26, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 26, 26, 0.06) 1px, transparent 1px);
+}
+
+/* Dark Drafting Viewport Pattern */
+.bg-cad-dark-grid {
+  background-size: 20px 20px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+}
+
+/* Editorial Antique Brass / Gold Text Gradient */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #1A1A1A 0%, #7A5F26 50%, #B89748 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-dark-text {
+  background: linear-gradient(135deg, #F5F2EE 0%, #D4AF37 50%, #E8D28A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom Editorial Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #EBE7E0;
+}
+::-webkit-scrollbar-thumb {
+  background: #C4BFB6;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1A1A1A;
+}
+
+/* Architectural Stamp & Border Helpers */
+.editorial-card {
+  background-color: #FFFFFF;
+  border: 1px solid #D1CEC8;
+}
+
+.editorial-card-muted {
+  background-color: #FAF8F5;
+  border: 1px solid #D1CEC8;
+}
+
+.editorial-stamp {
+  border: 1px solid #1A1A1A;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
